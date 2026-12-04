@@ -1,0 +1,108 @@
+# Pruebas del backend + publicación del frontend en GitHub Pages.
+# - Sin la variable de repositorio API_URL => se publica el MODO DEMO (sin servidor).
+# - Con API_URL (Settings › Secrets and variables › Actions › Variables) => se publica conectado a la API real.
+# - Al ejecutarlo a mano (Actions › CI y GitHub Pages › Run workflow) se puede forzar el modo demo.
+name: CI y GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Modo a publicar'
+        type: choice
+        options: [auto, demo]
+        default: auto
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NODE_VERSION: 24
+
+jobs:
+  backend-tests:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: capacitacion
+          POSTGRES_USER: capacitacion_app
+          POSTGRES_PASSWORD: ci-only-password
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U capacitacion_app" --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://capacitacion_app:ci-only-password@localhost:5432/capacitacion
+      JWT_SECRET: ci-only-secret-0123456789-abcdefghijklmnop
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - run: npm audit --omit=dev --audit-level=high
+      - run: npm run db:init > /dev/null   # no deja la clave temporal del admin de CI en los registros
+      - run: npm test
+
+  build-frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm audit --omit=dev --audit-level=high
+      - name: Compilar
+        env:
+          API_URL: ${{ inputs.mode != 'demo' && vars.API_URL || '' }}
+          BASE_HREF: /${{ github.event.repository.name }}/
+        run: |
+          if [ -n "$API_URL" ]; then
+            echo "::notice::Publicando conectado a la API $API_URL"
+            npm run configure
+            npx ng build --configuration production --base-href "$BASE_HREF"
+            # Comprobación: el backend simulado y las respuestas del curso no deben estar en producción.
+            if grep -qE "cap_demo_db|demo-data" dist/frontend/browser/*.js; then
+              echo "::error::La compilación de producción contiene código del modo demo"; exit 1
+            fi
+          else
+            echo "::notice::Publicando en MODO DEMO (datos en el navegador)"
+            npm run build:demo -- --base-href "$BASE_HREF"
+          fi
+          touch dist/frontend/browser/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: frontend/dist/frontend/browser
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: [backend-tests, build-frontend]
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

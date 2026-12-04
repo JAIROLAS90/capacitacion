@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.angular/
+.env
+.env.*
+!.env.example
+*.log
+frontend/src/demo-data/
+.DS_Store
+Thumbs.db

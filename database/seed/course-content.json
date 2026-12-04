@@ -1,0 +1,421 @@
+{
+  "course": {
+    "slug": "protocolo-atencion-cliente",
+    "title": "Protocolo de Atención al Cliente",
+    "headline": "La experiencia que fideliza",
+    "subtitle": "con énfasis en quejas y reclamos",
+    "kicker": "Manual de capacitación · Gestión de Conducta de Mercado",
+    "organization": "Cooperativa de Ahorro y Crédito Vis Andes",
+    "passPercentage": 80
+  },
+  "agencies": [
+    "Matriz",
+    "Salcedo",
+    "Latacunga",
+    "Pujilí",
+    "Cusubamba",
+    "Belisario Quevedo",
+    "Saquisilí",
+    "Santa Rosa (Ambato)",
+    "Riobamba",
+    "Huachi (Ambato)"
+  ],
+  "sections": [
+    {
+      "position": 0,
+      "title": "Inicio",
+      "contentHtml": "<div class=\"g2 ga\" style=\"margin-bottom:28px\">\n    <div>\n      <div class=\"kick\">Presentación</div>\n      <h2>Una sola forma de atender: la que hace volver al socio</h2>\n      <p>Este manual acompaña la capacitación <b>\"La experiencia que fideliza\"</b> y resume, de forma práctica, el Protocolo de Atención al Cliente de la Cooperativa Vis Andes. Cada sección explica qué hacemos, por qué lo hacemos y cómo se ve en la práctica.</p>\n      <p>Desde la gestión de conducta de mercado, la atención no es solo cortesía: es la forma en que la cooperativa cumple su deber de <b>tratar al socio de manera justa, informarle con transparencia, ofrecerle productos que de verdad necesita y resolver sus quejas y reclamos</b> con oportunidad.</p>\n    </div>\n    <div class=\"cover\">Cooperativa de Ahorro y Crédito Vis Andes · Noviembre 2026</div>\n  </div>\n  <div class=\"g2\" style=\"margin-bottom:26px\">\n    <div class=\"soft\"><h3>Objetivos de aprendizaje</h3>\n      <ul class=\"ck\"><li>Aplicar el saludo, la despedida y la atención telefónica institucional.</li><li>Recorrer las cuatro fases del servicio en cada atención.</li><li>Cumplir los nueve ejes del modelo de atención de Vis Andes.</li><li>Diferenciar una consulta, una queja y un reclamo.</li><li>Recibir, registrar y responder un reclamo dentro de los plazos.</li></ul></div>\n    <div class=\"card\"><h3>A quién está dirigido</h3><p>A todo el personal de Matriz y de las agencias, en especial a quienes tienen contacto con socios: atención al cliente, cajas, asesores de negocio, captaciones y jefaturas de agencia.</p>\n      <h3>Cómo usar este manual</h3><p style=\"margin:0\">Avanza por las pestañas en orden. Cuando termines, abre la pestaña <b>Evaluación</b> y resuelve los tres juegos: tienes hasta tres intentos. Si no apruebas, repasa las secciones que se reinicien y vuelve a intentarlo.</p></div>\n  </div>\n  <h3>El modelo de atención en una mirada</h3>\n  <p style=\"color:#666\">Toca un eje para ir a su sección.</p>\n  <div class=\"ejes\">\n    <button data-go=\"4\"><h4>1 · Imagen y presentación</h4><span>Agencia ordenada y colaborador impecable.</span></button>\n    <button data-go=\"5\"><h4>2 · Primer contacto</h4><span>Saludo cordial, contacto visual y el nombre del socio.</span></button>\n    <button data-go=\"5\"><h4>3 · Diagnóstico de necesidades</h4><span>Escuchar antes de hablar.</span></button>\n    <button data-go=\"5\"><h4>4 · Calidad de la información</h4><span>Costo, plazo, beneficio y requisito.</span></button>\n    <button data-go=\"6\"><h4>5 · Gestión comercial responsable</h4><span>Solo con aceptación expresa del socio.</span></button>\n    <button data-go=\"6\"><h4>6 · Trato y experiencia emocional</h4><span>Paciencia y respeto con cada persona.</span></button>\n    <button data-go=\"6\"><h4>7 · Resolución y cierre</h4><span>Resumir, confirmar y despedir.</span></button>\n    <button data-go=\"7\" class=\"hl\"><h4>8 · Quejas y reclamos</h4><span>Recibir, registrar y responder a tiempo.</span></button>\n    <button data-go=\"8\"><h4>9 · Cumplimiento del modelo</h4><span>Un mismo flujo en todas las agencias.</span></button>\n  </div>\n  <div class=\"redb\" style=\"margin-top:26px\"><h3>Marco de referencia</h3>\n    <div class=\"g2\" style=\"gap:14px;font-size:15px\">\n      <ul><li>Constitución de la República del Ecuador: bienes y servicios de calidad, información precisa y no engañosa, atención prioritaria.</li><li>Código Orgánico Monetario y Financiero: derechos de los usuarios financieros.</li><li>Normativa de la SEPS sobre riesgo de conducta de mercado y atención de quejas y reclamos.</li></ul>\n      <ul><li>Ley Orgánica de Protección de Datos Personales.</li><li>Ley Orgánica de las Personas con Discapacidad.</li><li>Instructivos INS-GCL-001 (Atención al Cliente) e INS-GCL-002 (Atención a personas con discapacidad y en situación de vulnerabilidad).</li></ul>\n    </div>\n  </div>"
+    },
+    {
+      "position": 1,
+      "title": "Fundamentos",
+      "contentHtml": "<div class=\"kick\">01 · Fundamentos</div>\n  <h2>De la atención a la experiencia</h2>\n  <div class=\"g2 ga\" style=\"grid-template-columns:minmax(0,260px) minmax(0,1fr);margin-bottom:28px\">\n    <img src=\"assets/course/img-06.jpg\" class=\"ph\" alt=\"Colaboradora de Vis Andes atendiendo a un socio\" style=\"height:300px;object-fit:contain\">\n    <div>\n      <p class=\"quote\">\"El socio no recuerda el trámite. Recuerda cómo lo tratamos.\"</p>\n      <p>Una atención correcta resuelve el trámite; una experiencia memorable hace que el socio vuelva y nos recomiende. La experiencia se construye con detalles visibles, lenguaje claro, soluciones rápidas y seguimiento.</p>\n      <p><b>Lo que no se mide se vuelve percepción; lo que se mide se convierte en mejora.</b> Por eso la atención se evalúa con encuestas, cliente fantasma y el registro de quejas y reclamos.</p>\n    </div>\n  </div>\n  <h2>Qué es el protocolo</h2>\n  <div class=\"g2 ga\">\n    <div>\n      <p>Es el conjunto de lineamientos que todos seguimos para dar un servicio adecuado al socio: la forma en que decidimos tratar a las personas, todos los días.</p>\n      <p class=\"q2\">Un mismo estándar, la misma calidez en toda la cooperativa.</p>\n      <div><span class=\"pill\">Conducta de mercado</span><span class=\"pill\">Transparencia</span><span class=\"pill\">Oferta responsable</span><span class=\"pill\">Atención prioritaria</span><span class=\"pill\">Protección de datos</span><span class=\"pill\">Quejas y reclamos</span></div>\n    </div>\n    <div class=\"g2\" style=\"gap:12px\"><img src=\"assets/course/img-07.jpg\" class=\"ph\" alt=\"Atención en agencia\" style=\"height:260px\"><img src=\"assets/course/img-08.jpg\" class=\"ph\" alt=\"Atención en el campo\" style=\"height:260px\"></div>\n  </div>\n  <div class=\"soft\" style=\"margin-top:26px\"><h3>Desde la conducta de mercado</h3><p style=\"margin:0\">Cada atención debe cumplir cuatro condiciones: <b>trato justo</b> (sin discriminación ni presión), <b>información idónea</b> (clara, completa y oportuna), <b>idoneidad del producto</b> (lo que se ofrece responde a la necesidad del socio) y <b>solución efectiva</b> de sus quejas y reclamos.</p></div>"
+    },
+    {
+      "position": 2,
+      "title": "Saludo y teléfono",
+      "contentHtml": "<div class=\"kick\">02 · Protocolo en todos los canales</div>\n  <h2>Las primeras y las últimas palabras</h2>\n  <p style=\"font-size:17px;color:#555\">El saludo y la despedida son iguales en ventanilla, por teléfono, en el WhatsApp institucional y en redes sociales. Cambia el canal; no cambia la calidez.</p>\n  <div class=\"g2 ga\" style=\"margin:22px 0\">\n    <img src=\"assets/course/img-09.jpg\" class=\"ph\" alt=\"Saludo en agencia\" style=\"height:280px\">\n    <div><h3>Saludo institucional</h3><div class=\"redb\" style=\"margin-bottom:12px\"><p class=\"script\">\"Buenos días / tardes / noches, bienvenido a Vis Andes, mi nombre es…, ¿en qué le puedo servir?\"</p></div><p style=\"margin:0\">Me presento, doy la bienvenida y me pongo al servicio del socio, con contacto visual, una sonrisa y una postura abierta. Pregunta su nombre y úsalo durante la atención.</p></div>\n  </div>\n  <div class=\"g2 ga\" style=\"margin-bottom:22px\">\n    <div><h3>Despedida institucional</h3><div class=\"orgb\" style=\"margin-bottom:12px\"><p class=\"script\">\"¿Le puedo servir en algo más? Muchas gracias por preferir a Vis Andes, fue un gusto atenderle.\"</p></div><p style=\"margin:0\">La pregunta final confirma que el socio no se va con dudas; el agradecimiento le recuerda que nos eligió. La despedida es lo último que siente el socio y, por eso, lo que más recuerda.</p></div>\n    <img src=\"assets/course/img-10.jpg\" class=\"ph\" alt=\"Despedida al socio\" style=\"height:280px\">\n  </div>\n  <div class=\"two\"><div class=\"ok\"><b>Así sí:</b> saludar de inmediato, llamar al socio por su nombre y despedirte con contacto visual.</div><div class=\"nok\"><b>Así no:</b> atender sin levantar la mirada, usar apelativos como \"mi amor\" o despedir con un \"siguiente\".</div></div>\n  <h2 style=\"margin-top:38px\">Atención telefónica</h2>\n  <p class=\"q2\">Por teléfono, el socio no nos ve, pero sí nos siente.</p>\n  <div class=\"g2\">\n    <div class=\"card\"><img src=\"assets/course/img-11.jpg\" class=\"ph\" alt=\"Llamada entrante\" style=\"height:220px;margin-bottom:14px\"><h3>Cuando atendemos una llamada</h3>\n      <ul class=\"ck\"><li>Contestar lo antes posible.</li><li>Hablar de forma relajada.</li><li>Mantener un volumen de voz moderado.</li><li>Contestar con educación y cortesía.</li><li>Cuidar la pronunciación.</li></ul>\n      <div class=\"soft\" style=\"margin-top:12px;padding:14px\"><p class=\"q2\" style=\"margin:0\">\"Vis Andes, buenos días / tardes / noches, [nombre y apellido] le saluda, ¿en qué le puedo servir?\"</p></div></div>\n    <div class=\"card\"><img src=\"assets/course/img-12.jpg\" class=\"ph\" alt=\"Llamada saliente\" style=\"height:220px;margin-bottom:14px\"><h3>Cuando realizamos una llamada</h3>\n      <ul class=\"ck\"><li>Saludar con un tono que proyecte seguridad y confianza.</li><li>Variar la entonación a lo largo de la conversación.</li><li>Preguntar si es buen momento para atendernos.</li><li>Si dejamos un mensaje, que sea claro y breve.</li></ul>\n      <div class=\"soft\" style=\"margin-top:12px;padding:14px\"><p class=\"q2\" style=\"margin:0\">\"Buenos días / tardes / noches, mi nombre es [nombre y apellido], de la Cooperativa Vis Andes…\"</p></div></div>\n  </div>\n  <div class=\"g3\" style=\"margin-top:18px\">\n    <div class=\"soft\"><h4>Sonríe antes de contestar</h4><span>La sonrisa cambia el tono de voz y el socio la percibe.</span></div>\n    <div class=\"soft\"><h4>Identidad antes de información</h4><span>Verifica la identidad del socio antes de dar datos de sus cuentas.</span></div>\n    <div class=\"soft\"><h4>Nada de canales personales</h4><span>Usa solo la línea y los celulares institucionales.</span></div>\n  </div>"
+    },
+    {
+      "position": 3,
+      "title": "Canales y fases",
+      "contentHtml": "<div class=\"kick\">03 · Canales y fases del servicio</div>\n  <h2>Nuestros canales de atención</h2>\n  <img src=\"assets/course/img-13.jpg\" alt=\"Canales presenciales, electrónicos, impresos y telefónicos\" style=\"width:100%;margin-bottom:14px\">\n  <p>Atendemos por canales <b>presenciales</b> (agencias y oficinas), <b>electrónicos</b> (página web y redes sociales), <b>impresos</b> (comunicados y folletos) y <b>telefónicos</b> (central y celulares institucionales). El socio no ve canales: ve a Vis Andes. Por eso el estándar es uno solo.</p>\n  <h2 style=\"margin-top:34px\">Las cuatro fases del servicio</h2>\n  <img src=\"assets/course/img-14.jpg\" alt=\"Apertura, análisis y comprensión, intervención y solución, cierre\" style=\"width:100%;margin-bottom:18px\">\n  <div class=\"g2\" style=\"gap:14px\">\n    <div class=\"card\"><h3><span class=\"badge\">1</span>Apertura</h3><p style=\"margin:0\">Una bienvenida que haga sentir al socio reconocido y escuchado.</p></div>\n    <div class=\"card\"><h3><span class=\"badge\">2</span>Análisis y comprensión</h3><p style=\"margin:0\">Escuchar activamente, identificar la necesidad y confirmar lo entendido.</p></div>\n    <div class=\"card\"><h3><span class=\"badge\">3</span>Intervención y solución</h3><p style=\"margin:0\">Resolver con agilidad o informar con claridad quién, cuándo y cómo dará respuesta.</p></div>\n    <div class=\"card\"><h3><span class=\"badge\">4</span>Cierre</h3><p style=\"margin:0\">Confirmar que todo quedó resuelto y despedirse con calidez.</p></div>\n  </div>\n  <p class=\"q2\" style=\"text-align:center;margin-top:22px\">Si saltamos una fase, el socio lo nota. Si cumplimos las cuatro, el socio vuelve.</p>"
+    },
+    {
+      "position": 4,
+      "title": "Eje 1 · Imagen",
+      "contentHtml": "<div class=\"kick\">04 · Eje 1</div>\n  <h2>Imagen y presentación</h2>\n  <div class=\"g2 ga\" style=\"margin-bottom:26px\">\n    <div><p class=\"quote\">Antes de decir una sola palabra, ya estamos comunicando.</p><p style=\"margin:0\">Una agencia ordenada y limpia, bien iluminada, con material informativo actualizado y visible, y un colaborador impecable son la primera promesa que cumplimos. El blanco, el rojo y el naranja que vestimos son nuestra marca.</p></div>\n    <div class=\"g2\" style=\"gap:12px;grid-template-columns:1.3fr 1fr\"><img src=\"assets/course/img-15.jpg\" class=\"ph\" alt=\"Colaboradora con uniforme\" style=\"height:240px\"><img src=\"assets/course/img-16.jpg\" class=\"ph\" alt=\"Somos VA\" style=\"height:240px;object-fit:contain\"></div>\n  </div>\n  <h3>Uso del uniforme institucional</h3>\n  <img src=\"assets/course/img-17.jpg\" alt=\"Cronograma de uniformes de lunes a viernes\" style=\"width:100%;max-width:820px;margin:6px auto 8px\">\n  <p style=\"text-align:center;color:#666;font-size:14px\">El uniforme se usa según el cronograma entregado por Talento Humano: el mismo día, la misma imagen en todas las agencias.</p>\n  <h3 style=\"margin-top:22px\">Presentación del colaborador</h3>\n  <div class=\"g2\">\n    <ul class=\"ck\"><li>Usa el carnet que te identifica como colaborador de la COAC Vis Andes.</li><li>Utiliza el uniforme institucional limpio y planchado.</li><li>Cuida diariamente tu higiene personal.</li><li>Mantén el cabello limpio y arreglado.</li><li>Mantén las manos y uñas cuidadas y arregladas.</li></ul>\n    <ul class=\"ck\"><li>El maquillaje debe ser natural, con una imagen sobria y agradable.</li><li>No te maquilles en el sitio de trabajo, a la vista del público o de tus compañeros.</li><li>Evita aretes, hebillas, diademas y accesorios que llamen la atención.</li><li>Los hombres se afeitan a diario o mantienen la barba bien arreglada.</li></ul>\n  </div>"
+    },
+    {
+      "position": 5,
+      "title": "Ejes 2 a 4",
+      "contentHtml": "<div class=\"kick\">04 · Ejes 2 a 4</div>\n  <h2>Del primer contacto a la información clara</h2>\n  <div class=\"eje\"><img src=\"assets/course/img-18.jpg\" class=\"ph\" alt=\"Primer contacto\" style=\"object-position:top\"><div><h3><span class=\"badge\">2</span>Primer contacto y bienvenida</h3><p class=\"q2\">\"Buenos días, bienvenido a Vis Andes, mi nombre es… ¿en qué le puedo servir?\"</p><p>Cuentan el tiempo de espera inicial, el saludo cordial y personalizado, el contacto visual, el lenguaje corporal y la identificación del socio por su nombre. Los primeros treinta segundos deciden la conversación.</p><div class=\"two\"><div class=\"ok\"><b>Así sí:</b> mirar al socio apenas llega.</div><div class=\"nok\"><b>Así no:</b> hacerlo esperar sin explicarle por qué.</div></div></div></div>\n  <div class=\"eje\"><img src=\"assets/course/img-19.jpg\" class=\"ph\" alt=\"Diagnóstico de necesidades\"><div><h3><span class=\"badge\">3</span>Diagnóstico de necesidades</h3><p class=\"q2\">Escuchar antes de hablar es la base de todo lo demás.</p><p>Preguntamos: <i>¿qué desea lograr con este trámite?</i> y repetimos lo entendido: <i>entonces, usted necesita…</i> No se puede ofrecer una buena solución a un problema que no entendemos.</p><div class=\"two\"><div class=\"ok\"><b>Así sí:</b> confirmar la necesidad antes de proponer.</div><div class=\"nok\"><b>Así no:</b> interrumpir o adivinar lo que el socio quiere.</div></div></div></div>\n  <div class=\"eje\"><img src=\"assets/course/img-20.jpg\" class=\"ph\" alt=\"Calidad de la información\"><div><h3><span class=\"badge\">4</span>Calidad de la información</h3><p class=\"q2\">La claridad de hoy evita el reclamo de mañana.</p><p>Explicamos con ejemplos sencillos el <b>costo, plazo, beneficio y requisito</b>. Dominamos el producto, somos transparentes con tasas y condiciones y evitamos tecnicismos.</p><div class=\"two\"><div class=\"ok\"><b>Así sí:</b> mostrar la cuota y el costo total con un ejemplo.</div><div class=\"nok\"><b>Así no:</b> omitir costos o condiciones \"para no complicar\".</div></div></div></div>"
+    },
+    {
+      "position": 6,
+      "title": "Ejes 5 a 7",
+      "contentHtml": "<div class=\"kick\">04 · Ejes 5 a 7</div>\n  <h2>Ofrecer bien, tratar mejor y cerrar con claridad</h2>\n  <div class=\"eje\"><img src=\"assets/course/img-21.jpg\" class=\"ph\" alt=\"Gestión comercial responsable\"><div><h3><span class=\"badge\">5</span>Gestión comercial responsable</h3><p class=\"q2\">Vender bien no es presionar: es conectar una necesidad con una solución.</p><p>Ofrecemos solo después de diagnosticar, explicamos el beneficio con claridad y respetamos la decisión del socio. <b>Nunca activamos un producto o servicio sin su aceptación expresa</b> ni condicionamos un producto a la contratación de otro.</p><div class=\"two\"><div class=\"ok\"><b>Así sí:</b> aceptar un \"no\" con la misma amabilidad.</div><div class=\"nok\"><b>Así no:</b> activar un seguro \"porque igual le conviene\".</div></div></div></div>\n  <div class=\"eje\"><img src=\"assets/course/img-22.jpg\" class=\"ph\" alt=\"Trato y experiencia emocional\"><div><h3><span class=\"badge\">6</span>Trato y experiencia emocional</h3><p class=\"q2\">La confianza se gana cuando el socio se siente respetado.</p><p>Actitud positiva, paciencia y respeto, sobre todo con quien tiene dudas repetidas o poca familiaridad financiera. Una frase que abre puertas: <i>con gusto le explico paso a paso.</i></p><div class=\"two\"><div class=\"ok\"><b>Así sí:</b> explicar las veces que haga falta, con calma.</div><div class=\"nok\"><b>Así no:</b> suspirar, mirar el reloj o mostrar cansancio.</div></div></div></div>\n  <div class=\"eje\"><img src=\"assets/course/img-23.jpg\" class=\"ph\" alt=\"Resolución y cierre\"><div><h3><span class=\"badge\">7</span>Resolución y cierre</h3><p class=\"q2\">Un cierre claro deja la puerta abierta para la próxima vez.</p><p>Resumimos lo realizado (<i>hoy dejamos hecho esto</i>), confirmamos que no falta nada y despedimos al socio por su nombre. Un buen cierre reduce los retornos innecesarios.</p><div class=\"two\"><div class=\"ok\"><b>Así sí:</b> confirmar \"¿quedó todo claro?\".</div><div class=\"nok\"><b>Así no:</b> cerrar sin explicar los pasos pendientes.</div></div></div></div>"
+    },
+    {
+      "position": 7,
+      "title": "Eje 8 · Quejas y reclamos",
+      "contentHtml": "<div class=\"dark\" style=\"margin-bottom:28px\">\n    <div class=\"kick\" style=\"color:#FFE1D2\">05 · Hoy profundizamos</div>\n    <h2 style=\"font-size:clamp(28px,4vw,40px)\">Eje 8 · Quejas y reclamos</h2>\n    <p style=\"font-size:17px;max-width:62ch;margin:0\">Es fácil atender bien cuando todo sale bien. El verdadero carácter de un equipo se ve cuando algo sale mal: una queja bien atendida convierte a un socio molesto en nuestro mejor embajador.</p>\n  </div>\n  <h2>Queja y reclamo: no son lo mismo</h2>\n  <div class=\"g2\" style=\"grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);margin-bottom:24px\">\n    <div class=\"scroll\"><table><tr><th></th><th>Queja</th><th>Reclamo</th></tr>\n      <tr><td><b>Qué es</b></td><td>Insatisfacción con la atención recibida.</td><td>Un derecho posiblemente vulnerado o inconformidad con un producto, servicio, cobro u operación.</td></tr>\n      <tr><td><b>Origen</b></td><td>Trato, demora o calidad del servicio.</td><td>Condiciones, cobros, débitos, operaciones o información recibida.</td></tr>\n      <tr><td><b>Qué exige</b></td><td>Corregir la atención y prevenir que se repita.</td><td>Respuesta motivada y, de ser el caso, una solución o reparación.</td></tr></table></div>\n    <img src=\"assets/course/img-24.jpg\" class=\"ph\" alt=\"Atención de un reclamo\" style=\"height:250px\">\n  </div>\n  <h2>Se reciben por todos los canales, sin costo</h2>\n  <img src=\"assets/course/img-25.jpg\" alt=\"Agencias, central telefónica, página web y redes sociales\" style=\"width:100%;margin-bottom:8px\">\n  <p class=\"q2\" style=\"text-align:center\">El socio elige el canal. Nosotros garantizamos la misma atención.</p>\n  <h2 style=\"margin-top:30px\">La ruta del reclamo en tres pasos</h2>\n  <div class=\"flow\" style=\"margin-bottom:20px\">\n    <div class=\"card step\"><img src=\"assets/course/img-26.svg\" class=\"ph\" alt=\"Recibir\" style=\"height:160px\"><span class=\"n\">Paso 1</span><h3>Recibir</h3><p style=\"margin:0;font-size:15px\">Con empatía y calma, en cualquier canal. Dejar que el socio se explique sin interrumpir, no exigir requisitos adicionales a los establecidos, identificar si es consulta, queja o reclamo, y nunca restar importancia.</p></div>\n    <div class=\"arrow\">›</div>\n    <div class=\"card step\"><img src=\"assets/course/img-27.jpg\" class=\"ph\" alt=\"Registrar\" style=\"height:160px\"><span class=\"n\">Paso 2</span><h3>Registrar</h3><p style=\"margin:0;font-size:15px\">El mismo día, en el sistema institucional, aunque creamos que no procede. Entregar el código único (ticket de mesa de servicios), la fecha máxima de respuesta y el canal de contestación. Coordinar con el responsable de Gestión de Conducta de Mercado.</p></div>\n    <div class=\"arrow\">›</div>\n    <div class=\"card step\"><img src=\"assets/course/img-28.svg\" class=\"ph\" alt=\"Responder: plazo de respuesta\" style=\"height:160px;object-fit:contain\"><span class=\"n\">Paso 3</span><h3>Responder</h3><p style=\"margin:0;font-size:15px\">Con una respuesta clara y motivada, que atienda cada punto planteado, dentro del plazo. Informar siempre al socio que puede acudir a la SEPS si no recibe respuesta a tiempo o no está conforme.</p></div>\n  </div>\n  <div class=\"g2\" style=\"gap:14px\">\n    <div class=\"redb\" style=\"display:flex;gap:16px;align-items:center\"><div class=\"num\" style=\"color:#fff\">15</div><div><h4>días hábiles</h4><span>Plazo máximo para quejas y reclamos originados en el país.</span></div></div>\n    <div class=\"orgb\" style=\"display:flex;gap:16px;align-items:center\"><div class=\"num\" style=\"color:#fff\">40</div><div><h4 style=\"color:#fff\">días hábiles</h4><span>Plazo máximo para reclamos de operaciones internacionales, como las remesas.</span></div></div>\n  </div>\n  <div class=\"nok\" style=\"margin-top:14px\"><b>Mientras atendemos un reclamo:</b> no ofrecemos productos comerciales ni damos un trato diferente al socio por haber reclamado. Lo que no se registra, no existe.</div>\n  <h2 style=\"margin-top:34px\">Confidencialidad, siempre</h2>\n  <div class=\"g2 ga\" style=\"grid-template-columns:minmax(0,180px) minmax(0,1fr);margin-bottom:28px\">\n    <img src=\"assets/course/img-29.svg\" class=\"ph\" alt=\"Confidencialidad\" style=\"height:180px\">\n    <div><p class=\"q2\">La información del reclamo y de quien reclama se mantiene en reserva.</p><ul class=\"ck\"><li>No se comenta en voz alta ni en los pasillos.</li><li>No se comparte con terceros, incluidos familiares, sin autorización expresa del socio.</li><li>No sale de los canales oficiales de la cooperativa.</li></ul></div>\n  </div>\n  <h2>Perfiles difíciles, la misma calma</h2>\n  <div class=\"g2\" style=\"grid-template-columns:minmax(0,1fr) minmax(0,1fr)\">\n    <img src=\"assets/course/img-30.jpg\" class=\"ph\" alt=\"Tipos de clientes difíciles: desconfiado, sabelotodo, agresivo y exigente\">\n    <div class=\"scroll\"><table><tr><th>Perfil</th><th>Cómo actuamos</th></tr>\n      <tr><td><b>Desconfiado</b></td><td><b>Transparencia:</b> mostrar datos, documentos y condiciones por escrito.</td></tr>\n      <tr><td><b>Sabelotodo</b></td><td><b>Paciencia:</b> reconocer lo que sabe y completar la información sin discutir.</td></tr>\n      <tr><td><b>Agresivo</b></td><td><b>Diplomacia:</b> tono moderado aunque él suba la voz; no responder igual.</td></tr>\n      <tr><td><b>Exigente</b></td><td><b>Escuchar:</b> explicar con calma los pasos, tiempos y por qué son necesarios.</td></tr></table>\n      <div class=\"redb\" style=\"margin-top:14px;padding:16px\"><b>Escuchar, resolver o pedir apoyo al jefe de agencia.</b> Pedir ayuda no es debilidad: es profesionalismo.</div></div>\n  </div>"
+    },
+    {
+      "position": 8,
+      "title": "Eje 9 · Cumplimiento del modelo de atención",
+      "contentHtml": "<div class=\"kick\">06 · Eje 9</div>\n  <h2>Cumplimiento del modelo de atención</h2>\n  <div class=\"g2 ga\" style=\"margin-bottom:30px\">\n    <img src=\"assets/course/img-31.jpg\" class=\"ph\" alt=\"Agencia Vis Andes\" style=\"height:220px\">\n    <div><p class=\"q2\">Un mismo modelo en todas las agencias.</p><p style=\"margin:0\">Usar correctamente los espacios definidos y respetar el flujo de atención permite que el socio viva la misma experiencia en cualquier agencia, y que podamos medir, comparar y mejorar juntos, como una sola cooperativa.</p></div>\n  </div>\n  <h3>Cada espacio tiene su función</h3>\n  <p>Orientar al socio desde que llega hacia el espacio correcto evita filas innecesarias, reduce los tiempos de espera y asegura que cada trámite lo atienda la persona preparada para hacerlo.</p>\n  <div class=\"g2\" style=\"margin-bottom:14px\">\n    <div class=\"redb\"><h3>Cajas</h3><p style=\"margin-bottom:10px\">Destinadas a las <b>transacciones rápidas</b> de los socios:</p>\n      <ul class=\"ck\"><li>Depósitos</li><li>Retiros</li><li>Transferencias</li><li>Giros</li></ul></div>\n    <div class=\"orgb\"><h3 style=\"color:#fff\">Atención al cliente</h3><p style=\"margin-bottom:10px\">Destinada a los <b>trámites que requieren asesoría</b>:</p>\n      <ul class=\"ck\"><li>Desembolsos</li><li>Apertura de cuentas</li><li>Depósitos a plazo fijo</li><li>Información de crédito</li><li>Actualización de datos, entre otros</li></ul></div>\n  </div>\n  <div class=\"two\"><div class=\"ok\"><b>Así sí:</b> preguntar al socio qué trámite viene a realizar y orientarlo al espacio correcto desde el ingreso.</div><div class=\"nok\"><b>Así no:</b> dejar que haga la fila de cajas para un trámite de atención al cliente, o al revés.</div></div>"
+    },
+    {
+      "position": 9,
+      "title": "Nuestro compromiso",
+      "contentHtml": "<div class=\"kick\">07 · Nuestro compromiso</div>\n  <h2>El compromiso Vis Andes con cada socio</h2>\n  <div class=\"comp\" style=\"margin-bottom:30px\">\n    <div><i>1</i><h4>Recibir con su nombre</h4><span>Cada socio es saludado de forma cordial y personalizada, sin excepción.</span></div>\n    <div><i>2</i><h4>Escuchar antes de ofrecer</h4><span>Diagnosticamos la necesidad real antes de recomendar un producto.</span></div>\n    <div><i>3</i><h4>Asesorar, no solo informar</h4><span>Dominamos el portafolio para recomendar con criterio y transparencia.</span></div>\n    <div><i>4</i><h4>Cerrar confirmando satisfacción</h4><span>Ninguna atención termina sin verificar que el socio se va conforme.</span></div>\n    <div><i>5</i><h4>Medir con datos, no supuestos</h4><span>Encuestas, talleres y cliente fantasma guían cada mejora.</span></div>\n    <div><i>6</i><h4>Cuidar cada espacio y gesto</h4><span>La agencia y la presentación personal son la primera promesa cumplida.</span></div>\n  </div>\n  <h3>Cómo medimos el cumplimiento</h3>\n  <div class=\"scroll\"><table><tr><th>Indicador</th><th>Qué nos dice</th></tr>\n    <tr><td>Tiempo de espera y de atención</td><td>Si atendemos con agilidad en cada agencia.</td></tr>\n    <tr><td>Satisfacción del socio</td><td>Cómo percibe el socio la atención (encuestas).</td></tr>\n    <tr><td>Cumplimiento de estándares</td><td>Resultados de cliente fantasma y listas de verificación.</td></tr>\n    <tr><td>Quejas y reclamos</td><td>Número por cada 1.000 socios, % respondido en plazo y recurrencia.</td></tr>\n    <tr><td>Resolución en el primer contacto</td><td>Cuántos casos resolvemos sin que el socio regrese.</td></tr></table></div>\n  <div class=\"dark\" style=\"margin-top:30px\"><p style=\"font:600 clamp(18px,2.4vw,24px)/1.4 Poppins,sans-serif;margin:0\">\"En Vis Andes, cada experiencia de servicio es una oportunidad para transformar una atención en confianza, y cada encuentro en una razón para volver a elegirnos.\"</p></div>"
+    }
+  ],
+  "games": [
+    {
+      "position": 0,
+      "title": "¿Consulta, queja o reclamo?",
+      "subtitle": "Clasifica lo que dice el socio",
+      "description": "Lee lo que dice el socio e identifica qué es. Recuerda: la queja es por la atención; el reclamo, por un derecho posiblemente vulnerado.",
+      "layoutRow": true,
+      "quote": true,
+      "questions": [
+        {
+          "position": 0,
+          "prompt": "Esperé 40 minutos en ventanilla y nadie me explicó por qué.",
+          "options": [
+            "Consulta",
+            "Queja",
+            "Reclamo"
+          ],
+          "correctIndex": 1,
+          "explanation": "Es una queja: insatisfacción por la demora en la atención.",
+          "reviewSection": 5
+        },
+        {
+          "position": 1,
+          "prompt": "Me debitaron un seguro que nunca autoricé.",
+          "options": [
+            "Consulta",
+            "Queja",
+            "Reclamo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Es un reclamo: inconformidad con un cobro o servicio que no aceptó. Requiere respuesta motivada y, de ser el caso, reparación.",
+          "reviewSection": 5
+        },
+        {
+          "position": 2,
+          "prompt": "¿Qué requisitos necesito para abrir una cuenta de ahorros?",
+          "options": [
+            "Consulta",
+            "Queja",
+            "Reclamo"
+          ],
+          "correctIndex": 0,
+          "explanation": "Es una consulta: el socio solo pide información. Identificar el tipo de caso es parte del Paso 1.",
+          "reviewSection": 5
+        },
+        {
+          "position": 3,
+          "prompt": "El asesor me atendió con gesto de cansancio y ni me miró.",
+          "options": [
+            "Consulta",
+            "Queja",
+            "Reclamo"
+          ],
+          "correctIndex": 1,
+          "explanation": "Es una queja: insatisfacción con el trato recibido.",
+          "reviewSection": 5
+        },
+        {
+          "position": 4,
+          "prompt": "Me cobraron una comisión que no constaba en mi contrato.",
+          "options": [
+            "Consulta",
+            "Queja",
+            "Reclamo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Es un reclamo: inconformidad con un cobro, con un posible derecho vulnerado.",
+          "reviewSection": 5
+        },
+        {
+          "position": 5,
+          "prompt": "Envié una remesa hace una semana y todavía no llega.",
+          "options": [
+            "Consulta",
+            "Queja",
+            "Reclamo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Es un reclamo sobre una operación internacional; su plazo de respuesta es de hasta 40 días hábiles.",
+          "reviewSection": 6
+        },
+        {
+          "position": 6,
+          "prompt": "Llamé tres veces a la central telefónica y nadie contestó.",
+          "options": [
+            "Consulta",
+            "Queja",
+            "Reclamo"
+          ],
+          "correctIndex": 1,
+          "explanation": "Es una queja: insatisfacción con la calidad del servicio en un canal de atención.",
+          "reviewSection": 5
+        },
+        {
+          "position": 7,
+          "prompt": "La tasa de mi crédito salió más alta que la que me ofrecieron.",
+          "options": [
+            "Consulta",
+            "Queja",
+            "Reclamo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Es un reclamo: inconformidad con las condiciones de un producto.",
+          "reviewSection": 5
+        },
+        {
+          "position": 8,
+          "prompt": "¿Hasta qué hora atiende la agencia el sábado?",
+          "options": [
+            "Consulta",
+            "Queja",
+            "Reclamo"
+          ],
+          "correctIndex": 0,
+          "explanation": "Es una consulta: un pedido de información, sin inconformidad.",
+          "reviewSection": 5
+        }
+      ]
+    },
+    {
+      "position": 1,
+      "title": "Así sí, así no",
+      "subtitle": "Decide si la conducta cumple",
+      "description": "Lee cada situación y decide si cumple el protocolo (así sí) o lo incumple (así no).",
+      "layoutRow": true,
+      "quote": false,
+      "questions": [
+        {
+          "position": 0,
+          "prompt": "Saludar con contacto visual: “Buenos días, bienvenido a Vis Andes, mi nombre es… ¿en qué le puedo servir?”",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 0,
+          "explanation": "Así sí. Es la bienvenida del Eje 2: los primeros 30 segundos generan o pierden la confianza.",
+          "reviewSection": 2
+        },
+        {
+          "position": 1,
+          "prompt": "Ofrecerle un crédito o una póliza de inversión al socio mientras se le registra su reclamo.",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 1,
+          "explanation": "Así no. No ofrecemos productos comerciales mientras atendemos un reclamo.",
+          "reviewSection": 6
+        },
+        {
+          "position": 2,
+          "prompt": "Registrar el reclamo el mismo día, aunque creamos que no procede.",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 0,
+          "explanation": "Así sí. Todo caso se registra el mismo día en el módulo institucional.",
+          "reviewSection": 6
+        },
+        {
+          "position": 3,
+          "prompt": "Pedir al socio que regrese mañana con una carta escrita para recibir su queja.",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 1,
+          "explanation": "Así no. Recibimos en cualquier canal, sin exigir requisitos adicionales a los establecidos.",
+          "reviewSection": 5
+        },
+        {
+          "position": 4,
+          "prompt": "Activar un seguro al socio “porque igual le conviene”, sin preguntarle.",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 1,
+          "explanation": "Así no. Nunca activamos nada sin la aceptación expresa del socio (Eje 5).",
+          "reviewSection": 3
+        },
+        {
+          "position": 5,
+          "prompt": "Confirmar lo entendido: “Entonces, usted necesita…”.",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 0,
+          "explanation": "Así sí. Repetir lo entendido es parte del diagnóstico de necesidades (Eje 3).",
+          "reviewSection": 2
+        },
+        {
+          "position": 6,
+          "prompt": "Comentar en voz alta con un compañero el reclamo que acaba de presentar un socio.",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 1,
+          "explanation": "Así no. La información del reclamo y de quien reclama es confidencial.",
+          "reviewSection": 6
+        },
+        {
+          "position": 7,
+          "prompt": "Subir la voz ante un socio que grita, para hacerse escuchar.",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 1,
+          "explanation": "Así no. Con un socio agresivo mantenemos un tono de voz moderado.",
+          "reviewSection": 7
+        },
+        {
+          "position": 8,
+          "prompt": "Pedir apoyo al jefe de agencia cuando el caso nos supera.",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 0,
+          "explanation": "Así sí. Escuchar, ofrecer una solución y, si hace falta, pedir apoyo.",
+          "reviewSection": 7
+        },
+        {
+          "position": 9,
+          "prompt": "Resumir lo realizado y despedir al socio por su nombre, agradeciendo la visita.",
+          "options": [
+            "Así sí",
+            "Así no"
+          ],
+          "correctIndex": 0,
+          "explanation": "Así sí. Es el cierre del Eje 7: reduce retornos innecesarios.",
+          "reviewSection": 4
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Completa el protocolo",
+      "subtitle": "Plazos, datos y frases clave",
+      "description": "Elige la opción que completa correctamente cada enunciado.",
+      "layoutRow": false,
+      "quote": false,
+      "questions": [
+        {
+          "position": 0,
+          "prompt": "El plazo máximo para responder un reclamo es de…",
+          "options": [
+            "8 días hábiles",
+            "15 días hábiles",
+            "30 días calendario"
+          ],
+          "correctIndex": 1,
+          "explanation": "Quince días hábiles, con una respuesta motivada que atienda cada punto planteado.",
+          "reviewSection": 6
+        },
+        {
+          "position": 1,
+          "prompt": "Para operaciones internacionales, como las remesas, el plazo de respuesta es de hasta…",
+          "options": [
+            "40 días hábiles",
+            "15 días hábiles",
+            "60 días hábiles"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hasta 40 días hábiles para operaciones internacionales.",
+          "reviewSection": 6
+        },
+        {
+          "position": 2,
+          "prompt": "Al registrar el reclamo, el colaborador entrega al socio…",
+          "options": [
+            "Un número de turno para volver otro día",
+            "El código único, la fecha máxima de respuesta y el canal de contestación",
+            "Una copia de su cédula sellada"
+          ],
+          "correctIndex": 1,
+          "explanation": "Código único, fecha máxima de respuesta y canal por el que recibirá la contestación.",
+          "reviewSection": 6
+        },
+        {
+          "position": 3,
+          "prompt": "Si el socio no recibe respuesta a tiempo o no está conforme, puede acudir a…",
+          "options": [
+            "La Superintendencia de Bancos",
+            "La Defensoría del Pueblo",
+            "La Superintendencia de Economía Popular y Solidaria (SEPS)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Siempre le informamos que puede acudir a la SEPS.",
+          "reviewSection": 6
+        },
+        {
+          "position": 4,
+          "prompt": "Presentar una queja o un reclamo le cuesta al socio…",
+          "options": [
+            "Nada: es sin costo, por cualquier canal",
+            "Una tarifa administrativa",
+            "Depende del canal que use"
+          ],
+          "correctIndex": 0,
+          "explanation": "Se recibe por todos los canales y siempre sin costo.",
+          "reviewSection": 5
+        },
+        {
+          "position": 5,
+          "prompt": "Las cuatro fases del servicio, en orden, son…",
+          "options": [
+            "Bienvenida, venta, cobro y cierre",
+            "Apertura, análisis y comprensión, intervención y solución, cierre",
+            "Análisis, apertura, cierre y seguimiento"
+          ],
+          "correctIndex": 1,
+          "explanation": "Apertura, análisis y comprensión, intervención y solución, y cierre.",
+          "reviewSection": 2
+        },
+        {
+          "position": 6,
+          "prompt": "Al explicar un producto mencionamos con ejemplos claros su…",
+          "options": [
+            "Costo, plazo, beneficio y requisito",
+            "Solo la tasa más baja",
+            "Promoción del mes"
+          ],
+          "correctIndex": 0,
+          "explanation": "Costo, plazo, beneficio y requisito, en lenguaje sencillo (Eje 4).",
+          "reviewSection": 3
+        },
+        {
+          "position": 7,
+          "prompt": "Completa la frase del Eje 4: “La claridad de hoy evita…”",
+          "options": [
+            "la fila de mañana",
+            "el reclamo de mañana",
+            "la venta de mañana"
+          ],
+          "correctIndex": 1,
+          "explanation": "“La claridad de hoy evita el reclamo de mañana.”",
+          "reviewSection": 3
+        }
+      ]
+    }
+  ]
+}

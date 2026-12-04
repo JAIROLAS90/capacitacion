@@ -1,0 +1,32 @@
+# Blueprint de Render para la API (plan gratuito). La base PostgreSQL puede ser Neon o Supabase.
+# Render › New › Blueprint › selecciona este repositorio. Completa las variables marcadas con sync: false.
+services:
+  - type: web
+    name: capacitacion-api
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "24"
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_SSL
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false          # ej.: https://TU-USUARIO.github.io
+      - key: COOKIE_SAMESITE
+        value: none          # GitHub Pages y Render son sitios distintos
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: INITIAL_ADMIN_USERNAME
+        value: admin

@@ -1,0 +1,20 @@
+# Base de datos local para desarrollo. Uso: docker compose up -d
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: capacitacion-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: capacitacion
+      POSTGRES_USER: capacitacion_app
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-cambia-esta-clave}
+    ports:
+      - "127.0.0.1:${DB_PORT:-5433}:5432"   # solo accesible desde este equipo (5433 para no chocar con otro PostgreSQL)
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U capacitacion_app -d capacitacion"]
+      interval: 5s
+      retries: 10
+volumes:
+  pgdata:

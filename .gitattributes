@@ -1,0 +1,5 @@
+# Finales de línea uniformes entre Windows y los ejecutores Linux de GitHub Actions.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
